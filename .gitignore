@@ -1,0 +1,7 @@
+# 自分の PC だけの物（配らない）
+config.json
+settings.json
+__pycache__/
+_bak_*/
+icon_drafts/
+icons4.png
